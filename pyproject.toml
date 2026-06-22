@@ -3,5 +3,6 @@ name = "network-speed-tester"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "pydantic-settings>=2.14.2",
     "requests>=2.34.2",
 ]
